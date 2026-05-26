@@ -1,0 +1,1463 @@
+{
+  "personal": {
+    "name": "Pablo Albino Casio",
+    "role": "Estudiante de Ingeniería de Sistemas / Desarrollador / Administrador de Redes y Servidores",
+    "tagline": "Diseño experiencias digitales que conectan personas, infraestructura y aprendizaje técnico con una presentación profesional.",
+    "location": "Huánuco, Perú",
+    "university": "UNHEVAL",
+    "cycle": "V ciclo · 2025 / Presente",
+    "status": "Activo",
+    "email": "pablo.albino@example.com",
+    "avatar": "/avatar.jpg",
+    "socials": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/dashboard",
+        "icon": "Github",
+        "note": "Reemplazar por el perfil público antes de entregar."
+      },
+      {
+        "name": "Facebook",
+        "url": "https://web.facebook.com/pablo.albc.1",
+        "icon": "Facebook"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://www.instagram.com/?hl=es",
+        "icon": "Instagram"
+      }
+    ],
+    "faculty": "Facultad de Ingeniería de Sistemas e Informática",
+    "universityLogo": "/university-logo.png"
+  },
+  "highlights": [
+    {
+      "value": "50+",
+      "label": "bloques técnicos simulados"
+    },
+    {
+      "value": "25",
+      "label": "proyectos y laboratorios"
+    },
+    {
+      "value": "5",
+      "label": "áreas profesionales"
+    },
+    {
+      "value": "100%",
+      "label": "contenido editable desde JSON"
+    }
+  ],
+  "skills": [
+    "Next.js App Router",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Framer Motion",
+    "Docker",
+    "Linux",
+    "Ubuntu Server",
+    "OpenMediaVault",
+    "Cisco CLI",
+    "Packet Tracer",
+    "IPv6",
+    "OSPFv3",
+    "RIPng",
+    "VLAN",
+    "NAT",
+    "DNS",
+    "DHCP",
+    "SSH",
+    "Git",
+    "Markdown",
+    "Scratch",
+    "Modelamiento numérico",
+    "Newton-Raphson",
+    "Bisección",
+    "Secante",
+    "Pinyin",
+    "HSK"
+  ],
+  "sections": [
+    {
+      "id": "redes",
+      "title": "Ingeniería de Sistemas y Redes",
+      "eyebrow": "Cisco · Packet Tracer · IPv6",
+      "icon": "Network",
+      "summary": "Área profesional dedicada a ingeniería de sistemas y redes, con proyectos, laboratorios, guías y documentación técnica preparada para demostrar progreso real, criterio de ingeniería y capacidad de aprendizaje continuo.",
+      "projects": [
+        {
+          "id": "redes-proyecto-1",
+          "title": "Laboratorio OSPFv3 e IPv6 multired",
+          "period": "2025 - Presente",
+          "stack": [
+            "Cisco CLI",
+            "Packet Tracer",
+            "IPv6",
+            "OSPFv3"
+          ],
+          "summary": "Diseño y validación de una topología con tres routers, enlaces seriales y LAN dual-stack para verificar convergencia, tablas de vecinos y propagación de rutas IPv6.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en ingeniería de sistemas y redes, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta laboratorio ospfv3 e ipv6 multired como una evidencia técnica dentro del eje de ingeniería de sistemas y redes. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Cisco CLI, Packet Tracer, IPv6, OSPFv3, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "redes-proyecto-2",
+          "title": "Segmentación por VLANs y enlaces troncales",
+          "period": "2024 - 2025",
+          "stack": [
+            "VLAN",
+            "Switching",
+            "802.1Q",
+            "STP"
+          ],
+          "summary": "Implementación de VLANs académicas, administrativas y de invitados con trunk 802.1Q, puertos de acceso y pruebas de aislamiento lógico.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en ingeniería de sistemas y redes, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta segmentación por vlans y enlaces troncales como una evidencia técnica dentro del eje de ingeniería de sistemas y redes. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como VLAN, Switching, 802.1Q, STP, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "redes-proyecto-3",
+          "title": "NAT, PAT y salida controlada a Internet",
+          "period": "2025 - Presente",
+          "stack": [
+            "NAT",
+            "PAT",
+            "ACL",
+            "Routing"
+          ],
+          "summary": "Configuración de traducción de direcciones para laboratorios internos, listas de acceso y verificación de sesiones activas mediante comandos show.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en ingeniería de sistemas y redes, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta nat, pat y salida controlada a internet como una evidencia técnica dentro del eje de ingeniería de sistemas y redes. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como NAT, PAT, ACL, Routing, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "redes-proyecto-4",
+          "title": "RIPng vs OSPFv3: comparativa operacional",
+          "period": "2024 - 2025",
+          "stack": [
+            "RIPng",
+            "OSPFv3",
+            "IPv6",
+            "Troubleshooting"
+          ],
+          "summary": "Análisis de protocolos de enrutamiento dinámico para redes pequeñas y medianas considerando convergencia, complejidad y mantenimiento.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en ingeniería de sistemas y redes, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta ripng vs ospfv3: comparativa operacional como una evidencia técnica dentro del eje de ingeniería de sistemas y redes. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como RIPng, OSPFv3, IPv6, Troubleshooting, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "redes-proyecto-5",
+          "title": "Plan de direccionamiento IPv6 institucional",
+          "period": "2025 - Presente",
+          "stack": [
+            "IPv6",
+            "Subnetting",
+            "Documentación",
+            "Diseño lógico"
+          ],
+          "summary": "Modelo de subnetting con prefijos jerárquicos, documentación de gateways, reservas y criterios de crecimiento para aulas y laboratorios.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en ingeniería de sistemas y redes, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta plan de direccionamiento ipv6 institucional como una evidencia técnica dentro del eje de ingeniería de sistemas y redes. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como IPv6, Subnetting, Documentación, Diseño lógico, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Levantamiento de topología física y lógica",
+          "objective": "Explicar y evidenciar levantamiento de topología física y lógica dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 01/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 2,
+          "title": "Plan de direccionamiento ipv6 jerárquico",
+          "objective": "Explicar y evidenciar plan de direccionamiento IPv6 jerárquico dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 02/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 3,
+          "title": "Configuración de interfaces y gateways",
+          "objective": "Explicar y evidenciar configuración de interfaces y gateways dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 03/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 4,
+          "title": "Validación de vecinos ospfv3",
+          "objective": "Explicar y evidenciar validación de vecinos OSPFv3 dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 04/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 5,
+          "title": "Pruebas de conectividad extremo a extremo",
+          "objective": "Explicar y evidenciar pruebas de conectividad extremo a extremo dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 05/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 6,
+          "title": "Control de errores por comandos show",
+          "objective": "Explicar y evidenciar control de errores por comandos show dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 06/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 7,
+          "title": "Documentación de vlans y trunks",
+          "objective": "Explicar y evidenciar documentación de VLANs y trunks dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 07/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 8,
+          "title": "Políticas de nat y acl",
+          "objective": "Explicar y evidenciar políticas de NAT y ACL dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 08/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 9,
+          "title": "Tabla de riesgos de red",
+          "objective": "Explicar y evidenciar tabla de riesgos de red dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 09/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 10,
+          "title": "Bitácora de troubleshooting",
+          "objective": "Explicar y evidenciar bitácora de troubleshooting dentro del eje ingeniería de sistemas y redes.",
+          "summary": "Bloque técnico 10/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        }
+      ]
+    },
+    {
+      "id": "servidores",
+      "title": "Administración de Servidores e Infraestructura",
+      "eyebrow": "Ubuntu Server · NAS · Servicios",
+      "icon": "Server",
+      "summary": "Área profesional dedicada a administración de servidores e infraestructura, con proyectos, laboratorios, guías y documentación técnica preparada para demostrar progreso real, criterio de ingeniería y capacidad de aprendizaje continuo.",
+      "projects": [
+        {
+          "id": "servidores-proyecto-1",
+          "title": "Despliegue base en Ubuntu Server",
+          "period": "2025 - Presente",
+          "stack": [
+            "Ubuntu Server",
+            "SSH",
+            "Linux",
+            "Hardening"
+          ],
+          "summary": "Guía técnica para preparar un servidor limpio, endurecer acceso SSH, aplicar actualizaciones y registrar inventario inicial.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en administración de servidores e infraestructura, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta despliegue base en ubuntu server como una evidencia técnica dentro del eje de administración de servidores e infraestructura. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Ubuntu Server, SSH, Linux, Hardening, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "servidores-proyecto-2",
+          "title": "NAS con OpenMediaVault",
+          "period": "2024 - 2025",
+          "stack": [
+            "OpenMediaVault",
+            "NAS",
+            "SMB",
+            "Permisos"
+          ],
+          "summary": "Implementación de almacenamiento compartido para copias de seguridad, recursos académicos y carpetas por roles con permisos granulares.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en administración de servidores e infraestructura, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta nas con openmediavault como una evidencia técnica dentro del eje de administración de servidores e infraestructura. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como OpenMediaVault, NAS, SMB, Permisos, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "servidores-proyecto-3",
+          "title": "Servicios DHCP y DNS internos",
+          "period": "2025 - Presente",
+          "stack": [
+            "DHCP",
+            "DNS",
+            "Redes",
+            "Linux"
+          ],
+          "summary": "Configuración de servicios esenciales para laboratorios con reservas, nombres internos y diagnóstico de resolución local.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en administración de servidores e infraestructura, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta servicios dhcp y dns internos como una evidencia técnica dentro del eje de administración de servidores e infraestructura. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como DHCP, DNS, Redes, Linux, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "servidores-proyecto-4",
+          "title": "Monitoreo operativo de infraestructura",
+          "period": "2024 - 2025",
+          "stack": [
+            "Monitoring",
+            "Logs",
+            "Linux",
+            "SRE básico"
+          ],
+          "summary": "Propuesta de métricas y bitácora de disponibilidad para controlar uso de CPU, disco, memoria, latencia y eventos de red.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en administración de servidores e infraestructura, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta monitoreo operativo de infraestructura como una evidencia técnica dentro del eje de administración de servidores e infraestructura. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Monitoring, Logs, Linux, SRE básico, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "servidores-proyecto-5",
+          "title": "Backups y recuperación ante fallos",
+          "period": "2025 - Presente",
+          "stack": [
+            "Backups",
+            "NAS",
+            "RPO/RTO",
+            "Seguridad"
+          ],
+          "summary": "Estrategia 3-2-1 adaptada a laboratorios educativos con pruebas de restauración y control de versiones de archivos críticos.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en administración de servidores e infraestructura, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta backups y recuperación ante fallos como una evidencia técnica dentro del eje de administración de servidores e infraestructura. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Backups, NAS, RPO/RTO, Seguridad, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Instalación limpia y usuarios base",
+          "objective": "Explicar y evidenciar instalación limpia y usuarios base dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 01/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 2,
+          "title": "Endurecimiento ssh",
+          "objective": "Explicar y evidenciar endurecimiento SSH dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 02/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 3,
+          "title": "Actualización y repositorios",
+          "objective": "Explicar y evidenciar actualización y repositorios dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 03/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 4,
+          "title": "Particionado y montaje",
+          "objective": "Explicar y evidenciar particionado y montaje dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 04/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 5,
+          "title": "Servicios dhcp y dns",
+          "objective": "Explicar y evidenciar servicios DHCP y DNS dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 05/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 6,
+          "title": "Permisos en carpetas compartidas",
+          "objective": "Explicar y evidenciar permisos en carpetas compartidas dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 06/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 7,
+          "title": "Openmediavault y smb",
+          "objective": "Explicar y evidenciar OpenMediaVault y SMB dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 07/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 8,
+          "title": "Copias de seguridad",
+          "objective": "Explicar y evidenciar copias de seguridad dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 08/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 9,
+          "title": "Monitoreo de recursos",
+          "objective": "Explicar y evidenciar monitoreo de recursos dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 09/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 10,
+          "title": "Procedimiento de recuperación",
+          "objective": "Explicar y evidenciar procedimiento de recuperación dentro del eje administración de servidores e infraestructura.",
+          "summary": "Bloque técnico 10/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "title": "Proyectos de Impacto Social y Desarrollo",
+      "eyebrow": "Alfabetización · Scratch · Conectividad",
+      "icon": "HeartHandshake",
+      "summary": "Área profesional dedicada a proyectos de impacto social y desarrollo, con proyectos, laboratorios, guías y documentación técnica preparada para demostrar progreso real, criterio de ingeniería y capacidad de aprendizaje continuo.",
+      "projects": [
+        {
+          "id": "social-proyecto-1",
+          "title": "Alfabetización Digital para estudiantes",
+          "period": "2025 - Presente",
+          "stack": [
+            "Educación",
+            "Digitalización",
+            "Talleres",
+            "Impacto social"
+          ],
+          "summary": "Programa formativo para fortalecer el uso responsable de correo, navegación segura, documentos colaborativos y ciudadanía digital.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en proyectos de impacto social y desarrollo, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta alfabetización digital para estudiantes como una evidencia técnica dentro del eje de proyectos de impacto social y desarrollo. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Educación, Digitalización, Talleres, Impacto social, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "social-proyecto-2",
+          "title": "Pensamiento Computacional con Scratch",
+          "period": "2024 - 2025",
+          "stack": [
+            "Scratch",
+            "Algoritmos",
+            "STEAM",
+            "Didáctica"
+          ],
+          "summary": "Secuencia de aprendizaje para introducir algoritmos, eventos, ciclos y condicionales mediante retos visuales con retroalimentación inmediata.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en proyectos de impacto social y desarrollo, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta pensamiento computacional con scratch como una evidencia técnica dentro del eje de proyectos de impacto social y desarrollo. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Scratch, Algoritmos, STEAM, Didáctica, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "social-proyecto-3",
+          "title": "Conectividad digital institucional",
+          "period": "2025 - Presente",
+          "stack": [
+            "Conectividad",
+            "Wi-Fi",
+            "Gestión",
+            "Redes"
+          ],
+          "summary": "Diagnóstico y mejora progresiva de conectividad en ambientes educativos priorizando cobertura, seguridad y continuidad.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en proyectos de impacto social y desarrollo, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta conectividad digital institucional como una evidencia técnica dentro del eje de proyectos de impacto social y desarrollo. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Conectividad, Wi-Fi, Gestión, Redes, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "social-proyecto-4",
+          "title": "Portal informativo para comunidad educativa",
+          "period": "2024 - 2025",
+          "stack": [
+            "Next.js",
+            "UX",
+            "Contenido",
+            "Accesibilidad"
+          ],
+          "summary": "Prototipo de plataforma para centralizar comunicados, materiales, horarios y recursos de apoyo para estudiantes y docentes.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en proyectos de impacto social y desarrollo, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta portal informativo para comunidad educativa como una evidencia técnica dentro del eje de proyectos de impacto social y desarrollo. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Next.js, UX, Contenido, Accesibilidad, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "social-proyecto-5",
+          "title": "Taller de seguridad digital familiar",
+          "period": "2025 - Presente",
+          "stack": [
+            "Ciberseguridad",
+            "Concientización",
+            "Familias",
+            "Prevención"
+          ],
+          "summary": "Proyecto de sensibilización sobre contraseñas, estafas, privacidad y buenas prácticas para estudiantes y padres de familia.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en proyectos de impacto social y desarrollo, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta taller de seguridad digital familiar como una evidencia técnica dentro del eje de proyectos de impacto social y desarrollo. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Ciberseguridad, Concientización, Familias, Prevención, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Diagnóstico de brecha digital",
+          "objective": "Explicar y evidenciar diagnóstico de brecha digital dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 01/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 2,
+          "title": "Objetivos formativos",
+          "objective": "Explicar y evidenciar objetivos formativos dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 02/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 3,
+          "title": "Diseño de talleres",
+          "objective": "Explicar y evidenciar diseño de talleres dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 03/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 4,
+          "title": "Guía para correo institucional",
+          "objective": "Explicar y evidenciar guía para correo institucional dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 04/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 5,
+          "title": "Ciudadanía digital",
+          "objective": "Explicar y evidenciar ciudadanía digital dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 05/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 6,
+          "title": "Scratch con eventos",
+          "objective": "Explicar y evidenciar Scratch con eventos dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 06/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 7,
+          "title": "Scratch con condicionales",
+          "objective": "Explicar y evidenciar Scratch con condicionales dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 07/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 8,
+          "title": "Evaluación de aprendizajes",
+          "objective": "Explicar y evidenciar evaluación de aprendizajes dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 08/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 9,
+          "title": "Participación comunitaria",
+          "objective": "Explicar y evidenciar participación comunitaria dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 09/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 10,
+          "title": "Sostenibilidad del proyecto",
+          "objective": "Explicar y evidenciar sostenibilidad del proyecto dentro del eje proyectos de impacto social y desarrollo.",
+          "summary": "Bloque técnico 10/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        }
+      ]
+    },
+    {
+      "id": "academico",
+      "title": "Sección Académica y Modelamiento",
+      "eyebrow": "Métodos numéricos · Algoritmos · Ingeniería",
+      "icon": "Calculator",
+      "summary": "Área profesional dedicada a sección académica y modelamiento, con proyectos, laboratorios, guías y documentación técnica preparada para demostrar progreso real, criterio de ingeniería y capacidad de aprendizaje continuo.",
+      "projects": [
+        {
+          "id": "academico-proyecto-1",
+          "title": "Newton-Raphson aplicado a ingeniería",
+          "period": "2025 - Presente",
+          "stack": [
+            "Python",
+            "Newton-Raphson",
+            "Análisis numérico",
+            "Algoritmos"
+          ],
+          "summary": "Artículo técnico sobre convergencia, selección de punto inicial, derivadas y análisis de error en problemas no lineales.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en sección académica y modelamiento, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta newton-raphson aplicado a ingeniería como una evidencia técnica dentro del eje de sección académica y modelamiento. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Python, Newton-Raphson, Análisis numérico, Algoritmos, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "academico-proyecto-2",
+          "title": "Método de la Secante",
+          "period": "2024 - 2025",
+          "stack": [
+            "Secante",
+            "Cálculo",
+            "Modelamiento",
+            "Optimización"
+          ],
+          "summary": "Comparación con Newton-Raphson cuando la derivada no es sencilla de obtener, evaluando iteraciones y estabilidad.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en sección académica y modelamiento, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta método de la secante como una evidencia técnica dentro del eje de sección académica y modelamiento. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Secante, Cálculo, Modelamiento, Optimización, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "academico-proyecto-3",
+          "title": "Bisección y robustez computacional",
+          "period": "2025 - Presente",
+          "stack": [
+            "Bisección",
+            "Raíces",
+            "Pseudocódigo",
+            "Validación"
+          ],
+          "summary": "Desarrollo de algoritmo seguro para intervalos con cambio de signo, tolerancia y criterio de parada verificable.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en sección académica y modelamiento, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta bisección y robustez computacional como una evidencia técnica dentro del eje de sección académica y modelamiento. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Bisección, Raíces, Pseudocódigo, Validación, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "academico-proyecto-4",
+          "title": "Modelamiento de datos académicos",
+          "period": "2024 - 2025",
+          "stack": [
+            "Datos",
+            "SQL",
+            "Dashboards",
+            "ETL"
+          ],
+          "summary": "Diseño de tablas, indicadores y visualizaciones para seguimiento de asistencia, avance y desempeño en cursos técnicos.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en sección académica y modelamiento, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta modelamiento de datos académicos como una evidencia técnica dentro del eje de sección académica y modelamiento. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Datos, SQL, Dashboards, ETL, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "academico-proyecto-5",
+          "title": "Documentación técnica reproducible",
+          "period": "2025 - Presente",
+          "stack": [
+            "Documentación",
+            "Markdown",
+            "Git",
+            "Calidad"
+          ],
+          "summary": "Buenas prácticas para registrar hipótesis, entradas, salidas, versiones y conclusiones en trabajos de ingeniería.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en sección académica y modelamiento, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta documentación técnica reproducible como una evidencia técnica dentro del eje de sección académica y modelamiento. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Documentación, Markdown, Git, Calidad, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Formulación del problema",
+          "objective": "Explicar y evidenciar formulación del problema dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 01/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 2,
+          "title": "Criterio de convergencia",
+          "objective": "Explicar y evidenciar criterio de convergencia dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 02/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 3,
+          "title": "Newton-raphson",
+          "objective": "Explicar y evidenciar Newton-Raphson dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 03/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 4,
+          "title": "Secante",
+          "objective": "Explicar y evidenciar Secante dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 04/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 5,
+          "title": "Bisección",
+          "objective": "Explicar y evidenciar Bisección dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 05/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 6,
+          "title": "Análisis de error",
+          "objective": "Explicar y evidenciar análisis de error dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 06/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 7,
+          "title": "Pseudocódigo",
+          "objective": "Explicar y evidenciar pseudocódigo dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 07/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 8,
+          "title": "Validación de resultados",
+          "objective": "Explicar y evidenciar validación de resultados dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 08/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 9,
+          "title": "Visualización de iteraciones",
+          "objective": "Explicar y evidenciar visualización de iteraciones dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 09/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 10,
+          "title": "Conclusiones técnicas",
+          "objective": "Explicar y evidenciar conclusiones técnicas dentro del eje sección académica y modelamiento.",
+          "summary": "Bloque técnico 10/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        }
+      ]
+    },
+    {
+      "id": "idiomas",
+      "title": "Idiomas, Metas y Desarrollo Personal",
+      "eyebrow": "HSK · Pinyin · Ruta profesional",
+      "icon": "Languages",
+      "summary": "Área profesional dedicada a idiomas, metas y desarrollo personal, con proyectos, laboratorios, guías y documentación técnica preparada para demostrar progreso real, criterio de ingeniería y capacidad de aprendizaje continuo.",
+      "projects": [
+        {
+          "id": "idiomas-proyecto-1",
+          "title": "Ruta de aprendizaje HSK y Pinyin",
+          "period": "2025 - Presente",
+          "stack": [
+            "Chino",
+            "HSK",
+            "Pinyin",
+            "Disciplina"
+          ],
+          "summary": "Plan de estudio progresivo para lectura, pronunciación, vocabulario base y seguimiento de metas semanales.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en idiomas, metas y desarrollo personal, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta ruta de aprendizaje hsk y pinyin como una evidencia técnica dentro del eje de idiomas, metas y desarrollo personal. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Chino, HSK, Pinyin, Disciplina, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "idiomas-proyecto-2",
+          "title": "Inglés técnico para sistemas",
+          "period": "2024 - 2025",
+          "stack": [
+            "English",
+            "Documentation",
+            "Tech",
+            "Reading"
+          ],
+          "summary": "Banco de términos y rutinas de lectura para documentación de software, redes y servidores.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en idiomas, metas y desarrollo personal, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta inglés técnico para sistemas como una evidencia técnica dentro del eje de idiomas, metas y desarrollo personal. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como English, Documentation, Tech, Reading, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "idiomas-proyecto-3",
+          "title": "Marca personal como desarrollador",
+          "period": "2025 - Presente",
+          "stack": [
+            "Personal Branding",
+            "GitHub",
+            "Portafolio",
+            "Comunicación"
+          ],
+          "summary": "Estrategia de portafolio, repositorios, narrativa profesional y publicación constante de proyectos demostrables.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en idiomas, metas y desarrollo personal, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta marca personal como desarrollador como una evidencia técnica dentro del eje de idiomas, metas y desarrollo personal. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Personal Branding, GitHub, Portafolio, Comunicación, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "idiomas-proyecto-4",
+          "title": "Plan de especialización en DevOps",
+          "period": "2024 - 2025",
+          "stack": [
+            "DevOps",
+            "Docker",
+            "CI/CD",
+            "Linux"
+          ],
+          "summary": "Hoja de ruta para integrar Linux, Docker, CI/CD, observabilidad e infraestructura como código.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en idiomas, metas y desarrollo personal, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta plan de especialización en devops como una evidencia técnica dentro del eje de idiomas, metas y desarrollo personal. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como DevOps, Docker, CI/CD, Linux, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        },
+        {
+          "id": "idiomas-proyecto-5",
+          "title": "Gestión del tiempo académico",
+          "period": "2025 - Presente",
+          "stack": [
+            "Productividad",
+            "Metas",
+            "Hábitos",
+            "Estudio"
+          ],
+          "summary": "Sistema personal de planificación para equilibrar cursos, práctica técnica, documentación y proyectos extracurriculares.",
+          "impact": "Evidencia documentada para demostrar dominio práctico en idiomas, metas y desarrollo personal, con énfasis en análisis, implementación y validación técnica.",
+          "problem": "El reto principal fue transformar un requerimiento académico en una solución que pudiera sostenerse con argumentos técnicos, pruebas verificables y documentación clara.",
+          "solution": "Se diseñó un flujo modular: diagnóstico, diseño, ejecución, pruebas, control de errores y conclusiones. La solución prioriza orden, trazabilidad y facilidad de mantenimiento.",
+          "documentation": [
+            "Este módulo documenta gestión del tiempo académico como una evidencia técnica dentro del eje de idiomas, metas y desarrollo personal. El enfoque no se limita a mostrar una captura o un resultado final: se explica el problema, las restricciones, la decisión tomada y la forma en que se valida la solución. La intención es que cualquier docente, reclutador o compañero pueda revisar el proceso y entender por qué se eligió cada configuración, algoritmo o herramienta.",
+            "La metodología combina análisis previo, diseño, implementación, pruebas y registro de hallazgos. En la fase de análisis se identifican los recursos disponibles, los supuestos, los riesgos y los criterios de éxito. En la fase de implementación se trabajan tecnologías como Productividad, Metas, Hábitos, Estudio, cuidando que cada comando, componente o procedimiento tenga una finalidad clara y verificable.",
+            "Para mantener el CV actualizado, este contenido vive en un archivo JSON independiente. Eso permite corregir fechas, agregar repositorios, cambiar métricas o ampliar conclusiones sin tocar el layout del sitio. Esta separación entre datos y componentes demuestra una arquitectura mantenible, preparada para crecer hacia un CMS, MDX o una API interna.",
+            "El resultado esperado es una pieza de documentación profesional: descripción del contexto, evidencias de ejecución, decisiones técnicas, errores encontrados, acciones correctivas y aprendizajes. Esta estructura convierte un proyecto académico en una experiencia presentable, con lenguaje de ingeniería y orientación a resultados."
+          ],
+          "deliverables": [
+            "Bitácora técnica con objetivos, pasos y evidencias.",
+            "Checklist de pruebas y criterios de validación.",
+            "Conclusiones redactadas con enfoque profesional.",
+            "Repositorio o carpeta preparada para anexos y capturas."
+          ],
+          "metrics": [
+            {
+              "label": "Profundidad",
+              "value": "Alta"
+            },
+            {
+              "label": "Documentación",
+              "value": "4 bloques"
+            },
+            {
+              "label": "Mantenibilidad",
+              "value": "JSON editable"
+            }
+          ]
+        }
+      ],
+      "chapters": [
+        {
+          "number": 1,
+          "title": "Metas trimestrales",
+          "objective": "Explicar y evidenciar metas trimestrales dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 01/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 2,
+          "title": "Rutina de pinyin",
+          "objective": "Explicar y evidenciar rutina de Pinyin dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 02/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 3,
+          "title": "Vocabulario hsk",
+          "objective": "Explicar y evidenciar vocabulario HSK dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 03/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 4,
+          "title": "Lectura técnica en inglés",
+          "objective": "Explicar y evidenciar lectura técnica en inglés dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 04/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 5,
+          "title": "Glosario de redes",
+          "objective": "Explicar y evidenciar glosario de redes dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 05/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 6,
+          "title": "Presentación oral",
+          "objective": "Explicar y evidenciar presentación oral dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 06/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 7,
+          "title": "Registro de progreso",
+          "objective": "Explicar y evidenciar registro de progreso dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 07/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 8,
+          "title": "Portafolio bilingüe",
+          "objective": "Explicar y evidenciar portafolio bilingüe dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 08/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 9,
+          "title": "Marca personal",
+          "objective": "Explicar y evidenciar marca personal dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 09/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        },
+        {
+          "number": 10,
+          "title": "Disciplina y retroalimentación",
+          "objective": "Explicar y evidenciar disciplina y retroalimentación dentro del eje idiomas, metas y desarrollo personal.",
+          "summary": "Bloque técnico 10/10. Incluye contexto, procedimiento, criterios de éxito, errores frecuentes y recomendaciones de mejora. Este índice simula el volumen de un CV extendido de 50 hojas mediante documentación organizada, consultable y escalable."
+        }
+      ]
+    }
+  ]
+}

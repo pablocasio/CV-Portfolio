@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+.gitignore
+npm-debug.log
+README.local.md
+.env*.local
+.DS_Store
